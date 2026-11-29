@@ -1,0 +1,50 @@
+[33mcommit 40e7a5971f0b8c10f5979f04ecf507153473d194[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: Hafiz Abdul Raheem <chhafizidrees123@gmail.com>
+Date:   Sun Nov 1 11:36:51 2026 +0500
+
+    NetCode
+
+ Assembly-CSharp-Editor.csproj                      |  208 [32m+[m[31m-[m
+ Assembly-CSharp.csproj                             |  230 [32m+[m[31m-[m
+ Assets/DefaultNetworkPrefabs.asset                 |   26 [32m+[m
+ Assets/Prefabs/NestedParentArmature_Unpack.prefab  |  392 [32m+[m
+ Assets/Scenes/SampleScene.unity                    | 1054 [32m++[m[31m-[m
+ Assets/Scripts/NetworkUI.cs                        |   39 [32m+[m
+ .../Prefabs/NestedParentArmature_Unpack.prefab     |  239 [32m+[m[31m-[m
+ .../Documentation/TextMesh Pro User Guide 2016.pdf |  Bin [31m0[m -> [32m694398[m bytes
+ Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt |   46 [32m+[m
+ Assets/TextMesh Pro/Fonts/LiberationSans.ttf       |  Bin [31m0[m -> [32m350200[m bytes
+ .../LiberationSans SDF - Drop Shadow.mat           |  106 [32m+[m
+ .../LiberationSans SDF - Fallback.asset            |  343 [32m+[m
+ .../LiberationSans SDF - Outline.mat               |  104 [32m+[m
+ .../Fonts & Materials/LiberationSans SDF.asset     | 7821 [32m++++++++++++++++++++[m
+ .../LineBreaking Following Characters.txt          |    1 [32m+[m
+ .../Resources/LineBreaking Leading Characters.txt  |    1 [32m+[m
+ .../Resources/Sprite Assets/EmojiOne.asset         |  659 [32m++[m
+ .../Style Sheets/Default Style Sheet.asset         |   68 [32m+[m
+ Assets/TextMesh Pro/Resources/TMP Settings.asset   |   46 [32m+[m
+ .../Shaders/TMP_Bitmap-Custom-Atlas.shader         |  143 [32m+[m
+ .../TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader  |  145 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader      |  143 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader |  317 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader     |  310 [32m+[m
+ .../Shaders/TMP_SDF-Mobile Masking.shader          |  247 [32m+[m
+ .../Shaders/TMP_SDF-Mobile Overlay.shader          |  240 [32m+[m
+ .../TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader |  106 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader  |  240 [32m+[m
+ .../Shaders/TMP_SDF-Surface-Mobile.shader          |  138 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader |  158 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMP_SDF.shader         |  317 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMP_Sprite.shader      |  116 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMPro.cginc            |   84 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc     |  157 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc |   85 [32m+[m
+ Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc    |  101 [32m+[m
+ .../TextMesh Pro/Sprites/EmojiOne Attribution.txt  |    3 [32m+[m
+ Assets/TextMesh Pro/Sprites/EmojiOne.json          |  156 [32m+[m
+ Assets/TextMesh Pro/Sprites/EmojiOne.png           |  Bin [31m0[m -> [32m112319[m bytes
+ .../armeabi-v7a/lib_burst_generated.txt            |   75 [32m+[m
+ URPWizard.csproj                                   |    8 [32m+[m
+ Unity.StarterAssets.Editor.csproj                  |    8 [32m+[m
+ Unity.StarterAssets.csproj                         |    8 [32m+[m
+ 43 files changed, 14242 insertions(+), 446 deletions(-)
